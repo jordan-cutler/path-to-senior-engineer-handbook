@@ -342,6 +342,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 
 ### Job boards
 - [AI Dev Jobs](https://aidevboard.com) - Job board focused on AI and machine learning engineering roles, with 7,400+ jobs from 400+ companies and a free REST API.
+- [Jobs Every Hour](https://jobseveryhour.com/roles/software-engineer/) - Software engineer jobs from employers' own career pages, with pay when the employer lists it. Free, no sign-up.
 - [Jobs in JS](https://jobsinjs.com/) - Job board for JavaScript developers.
 
 ## Helpful Tools
