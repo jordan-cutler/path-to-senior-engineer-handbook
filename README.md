@@ -343,6 +343,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 ### Job boards
 - [AI Dev Jobs](https://aidevboard.com) - Job board focused on AI and machine learning engineering roles, with 7,400+ jobs from 400+ companies and a free REST API.
 - [Jobs in JS](https://jobsinjs.com/) - Job board for JavaScript developers.
+- [Tivrin](https://tivrin.com) - AI-first global job platform with 600,000+ open roles across 33,000+ employers, 1-click career-portal autofill, stated-pay benchmarks, and open-source [ATS Resume & Negotiation Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates).
 
 ## Helpful Tools
 - [WriteEdge for writing tech specs](https://www.writeedge.ai/)
