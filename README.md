@@ -346,6 +346,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 
 ## Helpful Tools
 - [WriteEdge for writing tech specs](https://www.writeedge.ai/)
+- [github-repo-health-metrics-mcp](https://github.com/theluckystrike/github-repo-health-metrics-mcp) - Zero-key MCP server for inspecting GitHub repository health metrics, language breakdowns, and project comparisons.
 
 ## Other catalogs
 
