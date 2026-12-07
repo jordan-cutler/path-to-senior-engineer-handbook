@@ -346,6 +346,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 
 ## Helpful Tools
 - [WriteEdge for writing tech specs](https://www.writeedge.ai/)
+- [Engineering Profile Strength](https://www.engineeringleaders.io/engineering-profile-strength/) - Shows software engineers how their LinkedIn and GitHub footprint reads to recruiters and AI screening, and gives a fix plan.
 
 ## Other catalogs
 
