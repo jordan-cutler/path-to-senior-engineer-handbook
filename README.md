@@ -329,6 +329,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 - [Codemia](https://codemia.io)
 - [PracHub](https://prachub.com)
 - [bugfree.ai](https://bugfree.ai?utm_source=git-path-to-senior-engineer-handbook)
+- - [2026 Tech Interview Questions](https://github.com/hilinkjob/2026-Tech-Interview-Questions) - Daily-updated list of interview questions reported at North American tech companies, grouped by role.
 
 #### Mock interviews
 - [Pramp](https://www.pramp.com)
