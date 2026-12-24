@@ -206,6 +206,7 @@ This repo has all the resources you need to reach Senior Software Engineer!
 - [Hyperskill](https://hyperskill.org/tracks)
 - [LabEx](https://labex.io/)
 - [InterviewLegend](https://interviewlegend.com) - breaks down what specific companies ask across coding, system design, and behavioral interviews, based on first-hand reports
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual technical blog covering AI systems engineering, LLM benchmarks, and open-source developer tooling (140 deep-research studies, zero paywall).
 
 ## Papers
 
